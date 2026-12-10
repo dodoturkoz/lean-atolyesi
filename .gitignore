@@ -1,0 +1,8 @@
+/.lake/
+/AGENTS.md
+/organizasyon/
+/*.lean
+/lakefile.toml
+/lake-manifest.json
+/lean-toolchain
+.DS_Store
