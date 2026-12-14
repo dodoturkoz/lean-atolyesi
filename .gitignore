@@ -2,6 +2,7 @@
 /AGENTS.md
 /organizasyon/
 /*.lean
+!/Toplamlar.lean
 /lakefile.toml
 /lake-manifest.json
 /lean-toolchain
