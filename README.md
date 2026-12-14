@@ -19,7 +19,7 @@ Atölyeden önce tümevarım bölümünü okumanızı öneririz. Kitabın mantı
 
 ## Atölye programı
 
-Atölyede [Lean Web](https://live.lean-lang.org/) ve [Natural Number Game][oyun] (NNG) kullanacağız. Bilgisayarınıza herhangi bir program kurmanız gerekmemektedir. Ancak isterseniz Lean’in [kurulum seçeneklerine](#kurulum-seçenekleri) de bakabilirsiniz.
+Atölyede [Lean Web](https://live.lean-lang.org/) ve [Natural Number Game][oyun] (NNG) kullanacağız. Bilgisayarınıza herhangi bir program kurmanız gerekmemektedir. Ancak isterseniz Lean’in lokal [kurulum seçeneklerine](#kurulum-seçenekleri) de bakabilirsiniz.
 
 Lütfen atölyeye gelirken kendi bilgisayarınızı getirmeyi unutmayın.
 
@@ -40,10 +40,22 @@ Lütfen atölyeye gelirken kendi bilgisayarınızı getirmeyi unutmayın.
 
 ### Kurulum seçenekleri
 
-Atölyede Lean Web kullanacağımız için bilgisayarınıza Lean kurmanız veya GitHub hesabı açmanız gerekmemektedir.
+Atölyede Lean Web kullanacağımız için bilgisayarınıza Lean kurmanız veya GitHub hesabı açmanız gerekmemektedir. Alıştırmaları kendi bilgisayarınızda çalıştırmak isterseniz aşağıdaki adımları uygulayabilirsiniz.
 
-- Lean’i kendi bilgisayarınıza kurup çalıştırmak isterseniz [kurulum rehberini](https://lean-lang.org/install/) takip edebilirsiniz.
-- Kurulum yapmadan [Mathematics in Lean projesini GitHub Codespaces üzerinden](https://github.com/leanprover-community/mathematics_in_lean#to-use-this-repository-with-github-codespaces) de açabilirsiniz. Bu seçenek için bir GitHub hesabı gerekir.
+Öncelikle [Git](https://git-scm.com/downloads) ve [VS Code için Lean 4 eklentisinin](https://lean-lang.org/install/) bilgisayarınızda kurulu olduğundan emin olun. Eklentideki kurulum adımlarını tamamladıktan sonra terminalde aşağıdaki komutları sırayla çalıştırın.
+
+```sh
+git clone https://github.com/dodoturkoz/lean-atolyesi.git
+cd lean-atolyesi
+lake exe cache get
+lake build
+```
+
+Ardından VS Code ile `lean-atolyesi` klasörünü açın.
+
+Alıştırmalardaki `sorry` uyarıları normaldir. Her ispatı tamamladığınızda ilgili uyarı kaybolacaktır.
+
+Kurulum yapmadan [Mathematics in Lean projesini GitHub Codespaces üzerinden](https://github.com/leanprover-community/mathematics_in_lean#to-use-this-repository-with-github-codespaces) de açabilirsiniz. Bu seçenek için bir GitHub hesabı gerekir.
 
 [oyun]: https://adam.math.hhu.de/g/leanprover-community/nng4
 [tutorial]: https://adam.math.hhu.de/g/leanprover-community/nng4/tutorial
