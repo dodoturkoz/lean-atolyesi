@@ -32,10 +32,10 @@ Lütfen atölyeye gelirken kendi bilgisayarınızı getirmeyi unutmayın.
 | 11.20–12.00 | [NNG: Addition World][toplama] | Ortak |
 | 12.00–13.00 | Öğle yemeği | |
 | 13.00–13.15 | [NNG: Implication World][gerektirme] | Ortak |
-| 13.15–13.50 | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) kütüphanesi ve otomatik ispat taktikleri | Abdullah |
+| 13.15–13.50 | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) kütüphanesi ve bazı ispat taktikleri | Abdullah |
 | 13.50–14.00 | Ara | |
-| 14.00–14.50 | [Alıştırmalar (Lean Web)][toplamlar-web]: [`Toplamlar.lean`](Toplamlar.lean) | Doğukan |
-| 14.50–15.00 | Soru ve cevap | Ortak |
+| 14.00–14.30 | [Alıştırmalar (Lean Web)][toplamlar-web]: [`Toplamlar.lean`](Toplamlar.lean) | Doğukan |
+| 14.30–15.00 | Öklid’in asal sayıların sonsuzluğu ispatı | Abdullah |
 | 15.00–16.00 | Sosyal etkinlik | |
 
 ### Kurulum seçenekleri
