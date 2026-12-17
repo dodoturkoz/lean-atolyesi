@@ -51,7 +51,7 @@ lake exe cache get
 lake build
 ```
 
-Ardından VS Code ile `lean-atolyesi` klasörünü açın.
+Ardından VS Code ile `lean-atolyesi` klasörünü açın. Alıştırma dosyaları [`alistirmalar/`](alistirmalar/) klasöründedir.
 
 Alıştırmalardaki `sorry` uyarıları normaldir. Her ispatı tamamladığınızda ilgili uyarı kaybolacaktır.
 

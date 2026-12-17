@@ -2,5 +2,4 @@
 /AGENTS.md
 /organizasyon/
 /*.lean
-!/Toplamlar.lean
 .DS_Store
