@@ -1,7 +1,8 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.Cases
 import Mathlib.Tactic.Ring
+import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Sonlu kümeler ve toplamlar
 
@@ -23,6 +24,7 @@ def tekToplam (n : ℕ) : ℕ :=
 #eval tekToplam 0
 
 -- # İlk n tek sayının toplamı
+-- ## İspat 1: Tümevarım ile ispat
 
 #check Finset.sum_range_succ
 
@@ -35,13 +37,24 @@ theorem tekToplamKare (n : ℕ) : tekToplam n = n ^ 2 := by
   · sorry
   · sorry
 
--- # Ek alıştırmalar
+-- ## İspat 2: Gauss toplam formülü ile ispat
 
-lemma kareninKoku (a : ℕ) : Nat.sqrt (a ^ 2) = a := by
-  sorry
+-- Gauss toplam formülü:
+#check Finset.sum_range_id_mul_two
+-- (0 + 1 + ... + (n - 1)) * 2 = n * (n - 1)
 
-lemma karelerEsitse (a b : ℕ) (h : a ^ 2 = b ^ 2) : a = b := by
-  sorry
+#eval (0 : ℕ) - 1
+-- Lean dokümantasyonu: "For natural numbers, this operator saturates at 0: a - b = 0 when a ≤ b."
+-- Bu gibi durumlarda `ring` çalışmayabilir. Doğal sayılardaki `-` işleminden
+-- kurtulmak için `cases'` ile 0 ve k + 1 durumlarına ayırabilirsiniz.
 
-theorem terimSayisiniBul (n : ℕ) : tekToplam n = 49 → n = 7 := by
+lemma kareOzdesligi (n : ℕ) : n * (n - 1) + n = n ^ 2 := by
+  cases' n with k
+  · sorry
+  · sorry
+
+#check Finset.sum_add_distrib
+#check Finset.mul_sum
+
+theorem tekToplamKareAlternatif (n : ℕ) : tekToplam n = n ^ 2 := by
   sorry
