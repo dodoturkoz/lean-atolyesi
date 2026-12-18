@@ -4,7 +4,7 @@
 
 Atölyeyi [Matematiğin Peşinde](https://etkinlikler.matematiginpesinde.com/etkinlikler/matematiksel-ispatlar-icin-lean-atolyesi) ve [inzva](https://inzva.com/mathematics/lean-workshop) birlikte düzenliyor.
 
-**Atölye eğitimcileri:** Abdullah Uyu ve Doğukan E. Türköz
+**Eğitmen:** Doğukan E. Türköz
 
 Matematiksel bir ispatı bilgisayar yardımıyla nasıl doğrulayabiliriz? Bu atölyede Lean’i tanıyacak ve doğal sayıların bazı özelliklerini adım adım ispatlayacağız.
 
@@ -23,20 +23,20 @@ Atölyede [Lean Web](https://live.lean-lang.org/) ve [Natural Number Game][oyun]
 
 Lütfen atölyeye gelirken kendi bilgisayarınızı getirmeyi unutmayın.
 
-| Saat | Konu | Sunan |
-| --- | --- | --- |
-| 10.00–10.15 | Biçimsel matematiğe giriş | Abdullah |
-| 10.15–10.30 | [Lean arayüzüne giriş (Lean Web)][giris-web] | Doğukan |
-| 10.30–11.10 | [NNG: Tutorial World][tutorial] | Ortak |
-| 11.10–11.20 | Ara | |
-| 11.20–12.00 | [NNG: Addition World][toplama] | Ortak |
-| 12.00–13.00 | Öğle yemeği | |
-| 13.00–13.15 | [NNG: Implication World][gerektirme] | Ortak |
-| 13.15–13.40 | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) kütüphanesi ve bazı ispat taktikleri | Abdullah |
-| 13.40–13.50 | Ara | |
-| 13.50–14.25 | [Alıştırma: Tek sayıların toplamı (Lean Web)][toplamlar-web] · [Sunum](sunumlar/Toplamlar.pdf) | Doğukan |
-| 14.25–15.00 | Öklid’in asal sayıların sonsuzluğu ispatı | Abdullah |
-| 15.00–16.00 | Sosyal etkinlik | |
+| Saat | Konu |
+| --- | --- |
+| 10.00–10.15 | İspat asistanlarına ve Lean’e giriş |
+| 10.15–10.30 | [Lean arayüzüne giriş (Lean Web)][giris-web] |
+| 10.30–11.10 | [NNG: Tutorial World][tutorial] |
+| 11.10–11.20 | Ara |
+| 11.20–12.00 | [NNG: Addition World][toplama] |
+| 12.00–13.00 | Öğle yemeği |
+| 13.00–13.20 | [NNG: Implication World][gerektirme] |
+| 13.20–13.45 | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) ve otomatik ispat taktikleri |
+| 13.45–13.55 | Ara |
+| 13.55–14.40 | [Alıştırma: Tek sayıların toplamı (Lean Web)][toplamlar-web] · [Sunum](sunumlar/Toplamlar.pdf) |
+| 14.40–15.00 | Kapanış ve soru-cevap |
+| 15.00–16.00 | Sosyal etkinlik |
 
 ### Kurulum seçenekleri
 
