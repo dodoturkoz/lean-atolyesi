@@ -15,12 +15,12 @@
 -- `ikiKati` fonksiyonu bir doğal sayı alır ve iki katını verir.
 def ikiKati (n : Nat) : Nat := n + n
 
-#check ikiKati  -- ikiKati (n : Nat) : Nat
+#check (ikiKati)
 
 -- `def` ile sabit bir değere de ad verebilirsiniz.
 def ornekSayi : Nat := 5
-#eval ikiKati ornekSayi    -- 10
-#eval ikiKati (ikiKati 3)  -- 12
+#eval ikiKati ornekSayi
+#eval ikiKati (ikiKati 3)
 
 -- ## Önermeler ve ispatlar
 

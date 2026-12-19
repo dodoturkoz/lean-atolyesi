@@ -25,6 +25,7 @@ def tekToplam (n : ℕ) : ℕ :=
 
 -- # İlk n tek sayının toplamı
 -- ## İspat 1: Tümevarım ile ispat
+-- kendime not: sunuma gec
 
 #check Finset.sum_range_succ
 
@@ -38,6 +39,7 @@ theorem tekToplamKare (n : ℕ) : tekToplam n = n ^ 2 := by
   · sorry
 
 -- ## İspat 2: Gauss toplam formülü ile ispat
+-- kendime not: sunuma don
 
 -- Gauss toplam formülü:
 #check Finset.sum_range_id_mul_two
