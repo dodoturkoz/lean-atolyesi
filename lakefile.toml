@@ -9,4 +9,4 @@ rev = "v4.33.1"
 [[lean_lib]]
 name = "Workshop"
 srcDir = "alistirmalar"
-roots = ["Giris", "Toplamlar"]
+roots = ["Giris", "Taktikler", "Toplamlar"]
