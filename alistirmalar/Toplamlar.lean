@@ -1,12 +1,12 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.Cases
 import Mathlib.Tactic.Ring
-import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Sonlu kümeler ve toplamlar
 
 `Finset.range n`, n'den küçük doğal sayıların kümesidir.
+Her örnekte önce sonucu tahmin edin, sonra Lean'in çıktısıyla karşılaştırın.
 -/
 
 #eval Finset.range 4
@@ -23,9 +23,8 @@ def tekToplam (n : ℕ) : ℕ :=
 #eval tekToplam 5
 #eval tekToplam 0
 
--- # İlk n tek sayının toplamı
--- ## İspat 1: Tümevarım ile ispat
--- kendime not: sunuma gec
+-- ## Son terimi ayırın
+-- Dört terimden beş terime geçerken hangi tek sayıyı eklediniz?
 
 #check Finset.sum_range_succ
 
@@ -33,30 +32,9 @@ lemma siradakiTek (n : ℕ) :
     tekToplam (n + 1) = tekToplam n + (2 * n + 1) := by
   sorry
 
+-- ## İlk n pozitif tek sayının toplamının n² olduğunu tümevarımla ispatlayın
+-- Ardıl adımında `hd` varsayımını kullanmak için hedefte hangi toplamı görmeniz gerekir?
 theorem tekToplamKare (n : ℕ) : tekToplam n = n ^ 2 := by
   induction' n with d hd
   · sorry
   · sorry
-
--- ## İspat 2: Gauss toplam formülü ile ispat
--- kendime not: sunuma don
-
--- Gauss toplam formülü:
-#check Finset.sum_range_id_mul_two
--- (0 + 1 + ... + (n - 1)) * 2 = n * (n - 1)
-
-#eval (0 : ℕ) - 1
--- Lean dokümantasyonu: "For natural numbers, this operator saturates at 0: a - b = 0 when a ≤ b."
--- Bu gibi durumlarda `ring` çalışmayabilir. Doğal sayılardaki `-` işleminden
--- kurtulmak için `cases'` ile 0 ve k + 1 durumlarına ayırabilirsiniz.
-
-lemma kareOzdesligi (n : ℕ) : n * (n - 1) + n = n ^ 2 := by
-  cases' n with k
-  · sorry
-  · sorry
-
-#check Finset.sum_add_distrib
-#check Finset.mul_sum
-
-theorem tekToplamKareAlternatif (n : ℕ) : tekToplam n = n ^ 2 := by
-  sorry
