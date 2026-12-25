@@ -1,6 +1,6 @@
 # Matematiksel İspatlar için Lean Atölyesi
 
-Atölyeyi [Matematiğin Peşinde](https://etkinlikler.matematiginpesinde.com/etkinlikler/matematiksel-ispatlar-icin-lean-atolyesi) ve [inzva](https://inzva.com/mathematics/lean-workshop) birlikte düzenledi.
+Atölyeyi [Matematiğin Peşinde](https://etkinlikler.matematiginpesinde.com/etkinlikler/matematiksel-ispatlar-icin-lean-atolyesi) ve [inzva](https://inzva.com/mathematics/lean-workshop) birlikte düzenliyor. Yeni dönem duyuruları için etkinlik sayfalarını takip edebilirsiniz.
 
 Matematiksel bir ispatı bilgisayar yardımıyla nasıl doğrulayabiliriz? Bu atölyede Lean’i tanıyacak ve doğal sayıların bazı özelliklerini adım adım ispatlayacağız.
 
@@ -14,22 +14,22 @@ Atölye sonrasında gelen geri bildirimler doğrultusunda materyallerde küçük
 
 | Süre | Konu | Materyaller |
 | --- | --- | --- |
-| 30 dk | İspat asistanlarına ve Lean’e giriş | [Sunum](sunumlar/Giris.pdf) |
+| 50 dk | İspat asistanlarına ve Lean’e giriş | [Sunum](sunumlar/Giris.pdf) |
 | 30 dk | Lean arayüzüne giriş | [Alıştırmalar (Lean Web)][giris-web] |
-| 10 dk | Tip teorisi ve küme teorisi | Sunum |
-| 10 dk | Ara | |
+| 15 dk | Tip teorisi ve küme teorisi | Sunum |
+| 15 dk | Ara | |
 | 40 dk | Eşitlikleri yeniden yazma | [NNG: Tutorial World][tutorial] |
 
 ### Öğleden sonra
 
 | Süre | Konu | Materyaller |
 | --- | --- | --- |
-| 40 dk | Toplama ve tümevarım | [NNG: Addition World][toplama] |
+| 35 dk | Toplama ve tümevarım | [NNG: Addition World][toplama] |
 | 10 dk | Varsayımlar ve mantıksal çıkarım | Mantık alıştırmaları (Lean Web) |
-| 10 dk | Ara | |
-| 20 dk | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) ve otomatik ispat taktikleri | [Alıştırmalar (Lean Web)][taktikler-web] |
+| 15 dk | Ara | |
+| 15 dk | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) ve otomatik ispat taktikleri | [Alıştırmalar (Lean Web)][taktikler-web] |
 | 30 dk | Tek sayıların toplamı | [Alıştırmalar (Lean Web)][toplamlar-web] · [Sunum](sunumlar/Toplamlar.pdf) |
-| 10 dk | Kapanış ve soru-cevap | [Sunum](sunumlar/Kapanis.pdf) |
+| 15 dk | Kapanış ve soru-cevap | [Sunum](sunumlar/Kapanis.pdf) |
 
 Alıştırmalardaki `sorry` ifadeleri, ispatı sizin tamamlayacağınız yerleri gösterir. Her ispatı tamamladığınızda ilgili uyarı kaybolur.
 
