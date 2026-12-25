@@ -7,38 +7,6 @@ import Mathlib.Tactic.Ring
 -- Otomatik taktikler ispatı sizin yerinize üretir
 -- ama Lean'in çekirdeği üretilen ispatı yine adım adım denetler.
 
--- ## `ring`: cebirsel eşitlikler
-
--- Natural Number Game'deki çoğu eşitliği `ring` tek satırda kapatır.
-
-example (a b : ℕ) : a + b = b + a := by
-  ring
-
-example (a b : ℕ) : (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2 := by
-  ring
-
--- `ring` yerel varsayımlar içeren önermelerde ve eşitsizliklerde çalışmayabilir.
-example (a b : ℕ) (h : a = b) : a + 1 = b + 1 := by
-  sorry
-
--- ## `omega`: doğrusal aritmetik ve eşitsizlikler
-
--- `omega` doğal sayılardaki doğrusal eşitlikleri, eşitsizlikleri ve
--- varsayımları birlikte kullanabilir.
-
-example (a b : ℕ) (h : a = b) : a + 1 = b + 1 := by
-  omega
-
-example (n : ℕ) (h : 2 * n + 1 = 9) : n = 4 := by
-  omega
-
-example (a b : ℕ) (h1 : a ≤ b) (h2 : b < 10) : a < 10 := by
-  sorry
-
--- `omega` doğrusal olmayan (örneğin kareli) ifadelerde çalışmaz.
-example (a b : ℕ) : (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2 := by
-  sorry
-
 -- ## `simp`: sadeleştirme
 
 -- Sabah `0 + n = n` ifadesi `rfl` ile kapanmamıştı.
@@ -49,6 +17,24 @@ example (n : ℕ) : 0 + n * 1 = n := by
 
 -- Hangi kuralların kullanıldığını görmek için `simp?` deneyebilirsiniz.
 example (k : ℕ) : 0 + ((k + 1) - 1) * 1 = k := by
+  sorry
+
+-- ## `ring`: cebirsel eşitlikler
+
+-- `a + b = b + a` tek yönlü bir sadeleştirme olmadığı için `simp` ile kapanmaz:
+-- example (a b : ℕ) : a + b = b + a := by simp
+
+-- `ring` hazır kuralları sıralamak yerine iki tarafı standart biçime getirir;
+-- Natural Number Game'deki çoğu eşitliği tek satırda kapatır.
+
+example (a b : ℕ) : a + b = b + a := by
+  ring
+
+example (a b : ℕ) : (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2 := by
+  ring
+
+-- `ring` yerel varsayımları kendiliğinden kullanmaz.
+example (a b : ℕ) (h : a = b) : a + 1 = b + 1 := by
   sorry
 
 -- ## Mathlib'den hazır teorem kullanmak
