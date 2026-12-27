@@ -2,12 +2,16 @@
 
 -- `#check` ifadenin tipini gösterir.
 -- `#eval` ifadenin değerini hesaplar.
+-- `#print` ifadenin tanimini gosterir.
+
 #check 3            -- 3 : Nat
 #check true         -- Bool.true : Bool
 #check "Merhaba"    -- "Merhaba" : String
 #check (2 + 3)      -- 2 + 3 : Nat
+#check ['h', 'e', 'l', 'l', 'o']
 #eval 2 + 3         -- 5
 #eval true && false -- false
+#print Nat
 
 -- ## Tanımlar
 
