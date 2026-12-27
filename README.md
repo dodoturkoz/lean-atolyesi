@@ -12,24 +12,24 @@ Atölye sonrasında gelen geri bildirimler doğrultusunda materyallerde küçük
 
 ### Sabah
 
-| Süre | Konu | Materyaller |
-| --- | --- | --- |
-| 50 dk | İspat asistanlarına ve Lean’e giriş | [Sunum](sunumlar/Giris.pdf) |
-| 30 dk | Lean arayüzüne giriş | [Alıştırmalar (Lean Web)][giris-web] |
-| 15 dk | Tip teorisi ve küme teorisi | Sunum |
-| 15 dk | Ara | |
-| 40 dk | Eşitlikleri yeniden yazma | [NNG: Tutorial World][tutorial] |
+| Konu | Materyaller |
+| --- | --- |
+| İspat asistanlarına ve Lean’e giriş | [Sunum](sunumlar/Giris.pdf) |
+| Lean arayüzüne giriş | [Alıştırmalar (Lean Web)][giris-web] |
+| Tip teorisi ve küme teorisi | Sunum |
+| *Ara* | |
+| Eşitlikleri yeniden yazma | [NNG: Tutorial World][tutorial] |
 
 ### Öğleden sonra
 
-| Süre | Konu | Materyaller |
-| --- | --- | --- |
-| 35 dk | Toplama ve tümevarım | [NNG: Addition World][toplama] |
-| 10 dk | Varsayımlar ve mantıksal çıkarım | Mantık alıştırmaları (Lean Web) |
-| 15 dk | Ara | |
-| 15 dk | [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) ve otomatik ispat taktikleri | [Alıştırmalar (Lean Web)][taktikler-web] |
-| 30 dk | Tek sayıların toplamı | [Alıştırmalar (Lean Web)][toplamlar-web] · [Sunum](sunumlar/Toplamlar.pdf) |
-| 15 dk | Kapanış ve soru-cevap | [Sunum](sunumlar/Kapanis.pdf) |
+| Konu | Materyaller |
+| --- | --- |
+| Toplama ve tümevarım | [NNG: Addition World][toplama] |
+| Varsayımlar ve mantıksal çıkarım | Mantık alıştırmaları (Lean Web) |
+| *Ara* | |
+| [Mathlib](https://leanprover-community.github.io/mathlib4_docs/) ve otomatik ispat taktikleri | [Alıştırmalar (Lean Web)][taktikler-web] |
+| Tek sayıların toplamı | [Alıştırmalar (Lean Web)][toplamlar-web] · [Sunum](sunumlar/Toplamlar.pdf) |
+| Kapanış ve soru-cevap | [Sunum](sunumlar/Kapanis.pdf) |
 
 Alıştırmalardaki `sorry` ifadeleri, ispatı sizin tamamlayacağınız yerleri gösterir. Her ispatı tamamladığınızda ilgili uyarı kaybolur.
 
@@ -62,14 +62,12 @@ Kurulum yapmadan [Mathematics in Lean projesini GitHub Codespaces üzerinden](ht
 [oyun]: https://adam.math.hhu.de/g/leanprover-community/nng4
 [tutorial]: https://adam.math.hhu.de/g/leanprover-community/nng4/tutorial
 [toplama]: https://adam.math.hhu.de/g/leanprover-community/nng4/addition
-[gerektirme]: https://adam.math.hhu.de/g/leanprover-community/nng4/implication
 
 ## Atölyeden sonra
 
 Lean öğrenmeye devam etmek isterseniz aşağıdaki kaynaklardan yararlanabilirsiniz.
 
-- Mantıksal çıkarım üzerine ek alıştırmalar için [Natural Number Game · Implication World][gerektirme] bölümünü deneyebilirsiniz.
-- Diğer etkileşimli oyunlar için [Lean Game Server](https://adam.math.hhu.de/)
+- Etkileşimli oyunlar için [Lean Game Server](https://adam.math.hhu.de/)
 - Matematiksel ispat alıştırmaları için [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/)
 - Lean ile program yazmayı öğrenmek için [Functional Programming in Lean](https://lean-lang.org/functional_programming_in_lean/)
 - Lean’in teorik temellerini ve ispat yöntemlerini incelemek için [Theorem Proving in Lean 4](https://lean-lang.org/theorem_proving_in_lean4/)
