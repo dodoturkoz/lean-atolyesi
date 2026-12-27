@@ -1,4 +1,5 @@
 /.lake/
+/.vscode/
 /AGENTS.md
 /organizasyon/
 /*.lean
