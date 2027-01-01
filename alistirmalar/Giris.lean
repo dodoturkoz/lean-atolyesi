@@ -2,7 +2,7 @@
 
 -- `#check` ifadenin tipini gösterir.
 -- `#eval` ifadenin değerini hesaplar.
--- `#print` ifadenin tanimini gosterir.
+-- `#print` ifadenin tanımını gösterir.
 
 #check 3            -- 3 : Nat
 #check true         -- Bool.true : Bool
@@ -20,6 +20,9 @@
 def ikiKati (n : Nat) : Nat := n + n
 
 #check (ikiKati)
+
+-- Aynı fonksiyonu tipini açıkça belirterek de yazabilirsiniz:
+def ikiKati' : Nat → Nat := fun n => n + n
 
 -- `def` ile sabit bir değere de ad verebilirsiniz.
 def ornekSayi : Nat := 5

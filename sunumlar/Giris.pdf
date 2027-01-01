@@ -29,7 +29,7 @@ endobj
 [66 0 R 66 0 R 67 0 R 67 0 R 68 0 R 68 0 R 68 0 R 69 0 R 71 0 R 71 0 R 73 0 R 75 0 R 78 0 R 78 0 R 79 0 R 79 0 R 80 0 R 82 0 R 81 0 R 83 0 R 85 0 R 84 0 R 86 0 R 87 0 R]
 endobj
 10 0 obj
-[88 0 R 88 0 R 89 0 R 90 0 R 92 0 R 94 0 R 96 0 R 98 0 R 98 0 R 101 0 R 102 0 R 102 0 R 104 0 R 106 0 R 108 0 R 110 0 R 110 0 R 112 0 R 115 0 R 115 0 R 117 0 R 118 0 R]
+[88 0 R 88 0 R 89 0 R 90 0 R 92 0 R 94 0 R 96 0 R 96 0 R 98 0 R 101 0 R 102 0 R 102 0 R 104 0 R 106 0 R 108 0 R 110 0 R 110 0 R 112 0 R 115 0 R 115 0 R 117 0 R 118 0 R]
 endobj
 11 0 obj
 <</Type/StructElem/S/Span/P 119 0 R/A[<</O/Layout/Placement/Block>>]/K[0 1 2 3 4]/Pg 174 0 R>>
@@ -287,13 +287,13 @@ endobj
 <</Type/StructElem/S/Div/P 100 0 R/K[94 0 R]>>
 endobj
 96 0 obj
-<</Type/StructElem/S/Span/P 97 0 R/A[<</O/Layout/Placement/Block>>]/K[6]/Pg 181 0 R>>
+<</Type/StructElem/S/Span/P 97 0 R/A[<</O/Layout/Placement/Block>>]/K[6 7]/Pg 181 0 R>>
 endobj
 97 0 obj
 <</Type/StructElem/S/Div/P 100 0 R/K[96 0 R]>>
 endobj
 98 0 obj
-<</Type/StructElem/S/Span/P 99 0 R/A[<</O/Layout/Placement/Block>>]/K[7 8]/Pg 181 0 R>>
+<</Type/StructElem/S/Span/P 99 0 R/A[<</O/Layout/Placement/Block>>]/K[8]/Pg 181 0 R>>
 endobj
 99 0 obj
 <</Type/StructElem/S/Div/P 100 0 R/K[98 0 R]>>
@@ -407,7 +407,7 @@ endobj
 <</Type/Annot/Subtype/Link/Rect[763.104 18.635986 984 36.159973]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/dodoturkoz/lean-atolyesi)>>/F 4/StructParent 21/Contents(https://github.com/dodoturkoz/lean-atolyesi)>>
 endobj
 136 0 obj
-<</Type/Annot/Subtype/Link/Rect[40 66 984 120]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://live.lean-lang.org/#code=--%20%23%20Lean%27e%20giri%C5%9F%0A%0A--%20%60%23check%60%20ifadenin%20tipini%20g%C3%B6sterir.%0A--%20%60%23eval%60%20ifadenin%20de%C4%9Ferini%20hesaplar.%0A--%20%60%23print%60%20ifadenin%20tanimini%20gosterir.%0A%0A%23check%203%20%20%20%20%20%20%20%20%20%20%20%20--%203%20%3A%20Nat%0A%23check%20true%20%20%20%20%20%20%20%20%20--%20Bool.true%20%3A%20Bool%0A%23check%20%22Merhaba%22%20%20%20%20--%20%22Merhaba%22%20%3A%20String%0A%23check%20%282%20%2B%203%29%20%20%20%20%20%20--%202%20%2B%203%20%3A%20Nat%0A%23check%20%5B%27h%27%2C%20%27e%27%2C%20%27l%27%2C%20%27l%27%2C%20%27o%27%5D%0A%23eval%202%20%2B%203%20%20%20%20%20%20%20%20%20--%205%0A%23eval%20true%20%26%26%20false%20--%20false%0A%23print%20Nat%0A%0A--%20%23%23%20Tan%C4%B1mlar%0A%0A--%20%60def%60%20ile%20bir%20fonksiyon%20tan%C4%B1mlayabilirsiniz.%0A--%20%60ikiKati%60%20fonksiyonu%20bir%20do%C4%9Fal%20say%C4%B1%20al%C4%B1r%20ve%20iki%20kat%C4%B1n%C4%B1%20verir.%0Adef%20ikiKati%20%28n%20%3A%20Nat%29%20%3A%20Nat%20%3A%3D%20n%20%2B%20n%0A%0A%23check%20%28ikiKati%29%0A%0A--%20%60def%60%20ile%20sabit%20bir%20de%C4%9Fere%20de%20ad%20verebilirsiniz.%0Adef%20ornekSayi%20%3A%20Nat%20%3A%3D%205%0A%23eval%20ikiKati%20ornekSayi%0A%23eval%20ikiKati%20%28ikiKati%203%29%0A%0A--%20%23%23%20%C3%96nermeler%20ve%20ispatlar%0A%0A%23check%20%28ikiKati%203%20%3D%3D%207%29%20%20--%20ikiKati%203%20%3D%3D%207%20%3A%20Bool%0A%23eval%20ikiKati%203%20%3D%3D%207%20%20%20%20%20--%20false%0A%23check%20%28ikiKati%203%20%3D%206%29%20%20%20--%20ikiKati%203%20%3D%206%20%3A%20Prop%0A--%20%60Prop%60%2C%20yaln%C4%B1zca%20do%C4%9Fru%20ifadelerin%20de%C4%9Fil%2C%20t%C3%BCm%20matematiksel%20%C3%B6nermelerin%20tipidir.%0A--%20Yanl%C4%B1%C5%9F%20bir%20%C3%B6nerme%20de%20%60Prop%60%20tipindedir%2C%20yaln%C4%B1zca%20ispat%C4%B1%20yoktur.%0A%23check%20%28ikiKati%203%20%3D%207%29%20%20%20--%20ikiKati%203%20%3D%207%20%3A%20Prop%0A%0A--%20%60example%60%20ile%20bir%20%C3%B6nermeyi%20ad%20vermeden%20ifade%20edebilir%20ve%20ispatlayabilirsiniz.%0A--%20%60by%60%20ile%20taktik%20moduna%20ge%C3%A7ersiniz.%0A--%20%C4%B0mleci%20%60by%60%20s%C3%B6zc%C3%BC%C4%9F%C3%BCn%C3%BCn%20hemen%20sonuna%20getirin.%20Her%20ad%C4%B1mdan%20sonra%0A--%20Infoview%20panelinde%20%60%E2%8A%A2%60%20i%C5%9Faretinin%20sa%C4%9F%C4%B1ndaki%20hedefi%20okuyun.%0A--%20E%C5%9Fitli%C4%9Fin%20iki%20taraf%C4%B1%20tan%C4%B1msal%20olarak%20e%C5%9Fitse%20%60rfl%60%20hedefi%20kapat%C4%B1r.%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20ikiKati%20n%20%3D%20n%20%2B%20n%20%3A%3D%20by%0A%20%20unfold%20ikiKati%0A%20%20rfl%0A%0Aexample%20%3A%20ikiKati%203%20%3D%206%20%3A%3D%20by%20rfl%0A%0A--%20example%20%3A%20ikiKati%203%20%3D%207%20%3A%3D%20by%20rfl%0A%0A--%20%23%23%20Varsay%C4%B1mlar%0A%0A--%20%60h%20%3A%20x%20%3D%20y%60%20ifadesinde%20%60h%60%2C%20%60x%20%3D%20y%60%20%C3%B6nermesinin%20bir%20ispat%C4%B1d%C4%B1r.%0A--%20%60rw%20%5Bh%5D%60%20takti%C4%9Fi%20hedefteki%20%60x%60%20yerine%20%60y%60%20yazar.%0A%0Aexample%20%28x%20y%20%3A%20Nat%29%20%28h%20%3A%20x%20%3D%20y%29%20%3A%20ikiKati%20x%20%3D%20ikiKati%20y%20%3A%3D%20by%0A%20%20rw%20%5Bh%5D%0A%0A--%20%60theorem%60%20ile%20ispatlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20%C3%B6nermeye%20daha%20sonra%20kullanmak%20i%C3%A7in%20bir%20ad%20verebilirsiniz.%0A--%20%60sorry%60%2C%20tamamlanmas%C4%B1%20gereken%20bir%20ispat%20i%C3%A7in%20ge%C3%A7ici%20bir%20yer%20tutucudur%20ve%20uyar%C4%B1%20verir.%0A%0Atheorem%20ikiKatlariEsit%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20x%20%3D%20y%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20Bir%20e%C5%9Fitli%C4%9Fi%20sa%C4%9Fdan%20sola%20kullanmak%20i%C3%A7in%20%60rw%20%5B%E2%86%90%20h1%5D%60%20yazabilirsiniz.%0A--%20%60%E2%86%90%60%20i%C3%A7in%20%60%5Cl%60%20yaz%C4%B1p%20bo%C5%9Fluk%20b%C4%B1rak%C4%B1n.%0Atheorem%20ikiKatlariEsitTers%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20y%20%3D%20x%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20%23%23%20Tan%C4%B1msal%20e%C5%9Fitlik%20ile%20ispatlanabilir%20e%C5%9Fitlik%20fark%C4%B1%0A%0A--%20Matematikte%20bariz%20g%C3%B6r%C3%BCnen%20her%20e%C5%9Fitlik%20%60rfl%60%20ile%20kapanmaz.%0A%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20n%20%2B%200%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20example%20%28n%20%3A%20Nat%29%20%3A%200%20%2B%20n%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20Do%C4%9Fal%20say%C4%B1larda%20toplaman%C4%B1n%20%28%60Nat.add%60%29%20tan%C4%B1m%C4%B1...%0A--%20Natural%20Number%20Game%21%0A)>>/F 4/StructParent 23/Contents(https://live.lean-lang.org/#code=--%20%23%20Lean%27e%20giri%C5%9F%0A%0A--%20%60%23check%60%20ifadenin%20tipini%20g%C3%B6sterir.%0A--%20%60%23eval%60%20ifadenin%20de%C4%9Ferini%20hesaplar.%0A--%20%60%23print%60%20ifadenin%20tanimini%20gosterir.%0A%0A%23check%203%20%20%20%20%20%20%20%20%20%20%20%20--%203%20%3A%20Nat%0A%23check%20true%20%20%20%20%20%20%20%20%20--%20Bool.true%20%3A%20Bool%0A%23check%20%22Merhaba%22%20%20%20%20--%20%22Merhaba%22%20%3A%20String%0A%23check%20%282%20%2B%203%29%20%20%20%20%20%20--%202%20%2B%203%20%3A%20Nat%0A%23check%20%5B%27h%27%2C%20%27e%27%2C%20%27l%27%2C%20%27l%27%2C%20%27o%27%5D%0A%23eval%202%20%2B%203%20%20%20%20%20%20%20%20%20--%205%0A%23eval%20true%20%26%26%20false%20--%20false%0A%23print%20Nat%0A%0A--%20%23%23%20Tan%C4%B1mlar%0A%0A--%20%60def%60%20ile%20bir%20fonksiyon%20tan%C4%B1mlayabilirsiniz.%0A--%20%60ikiKati%60%20fonksiyonu%20bir%20do%C4%9Fal%20say%C4%B1%20al%C4%B1r%20ve%20iki%20kat%C4%B1n%C4%B1%20verir.%0Adef%20ikiKati%20%28n%20%3A%20Nat%29%20%3A%20Nat%20%3A%3D%20n%20%2B%20n%0A%0A%23check%20%28ikiKati%29%0A%0A--%20%60def%60%20ile%20sabit%20bir%20de%C4%9Fere%20de%20ad%20verebilirsiniz.%0Adef%20ornekSayi%20%3A%20Nat%20%3A%3D%205%0A%23eval%20ikiKati%20ornekSayi%0A%23eval%20ikiKati%20%28ikiKati%203%29%0A%0A--%20%23%23%20%C3%96nermeler%20ve%20ispatlar%0A%0A%23check%20%28ikiKati%203%20%3D%3D%207%29%20%20--%20ikiKati%203%20%3D%3D%207%20%3A%20Bool%0A%23eval%20ikiKati%203%20%3D%3D%207%20%20%20%20%20--%20false%0A%23check%20%28ikiKati%203%20%3D%206%29%20%20%20--%20ikiKati%203%20%3D%206%20%3A%20Prop%0A--%20%60Prop%60%2C%20yaln%C4%B1zca%20do%C4%9Fru%20ifadelerin%20de%C4%9Fil%2C%20t%C3%BCm%20matematiksel%20%C3%B6nermelerin%20tipidir.%0A--%20Yanl%C4%B1%C5%9F%20bir%20%C3%B6nerme%20de%20%60Prop%60%20tipindedir%2C%20yaln%C4%B1zca%20ispat%C4%B1%20yoktur.%0A%23check%20%28ikiKati%203%20%3D%207%29%20%20%20--%20ikiKati%203%20%3D%207%20%3A%20Prop%0A%0A--%20%60example%60%20ile%20bir%20%C3%B6nermeyi%20ad%20vermeden%20ifade%20edebilir%20ve%20ispatlayabilirsiniz.%0A--%20%60by%60%20ile%20taktik%20moduna%20ge%C3%A7ersiniz.%0A--%20%C4%B0mleci%20%60by%60%20s%C3%B6zc%C3%BC%C4%9F%C3%BCn%C3%BCn%20hemen%20sonuna%20getirin.%20Her%20ad%C4%B1mdan%20sonra%0A--%20Infoview%20panelinde%20%60%E2%8A%A2%60%20i%C5%9Faretinin%20sa%C4%9F%C4%B1ndaki%20hedefi%20okuyun.%0A--%20E%C5%9Fitli%C4%9Fin%20iki%20taraf%C4%B1%20tan%C4%B1msal%20olarak%20e%C5%9Fitse%20%60rfl%60%20hedefi%20kapat%C4%B1r.%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20ikiKati%20n%20%3D%20n%20%2B%20n%20%3A%3D%20by%0A%20%20unfold%20ikiKati%0A%20%20rfl%0A%0Aexample%20%3A%20ikiKati%203%20%3D%206%20%3A%3D%20by%20rfl%0A%0A--%20example%20%3A%20ikiKati%203%20%3D%207%20%3A%3D%20by%20rfl%0A%0A--%20%23%23%20Varsay%C4%B1mlar%0A%0A--%20%60h%20%3A%20x%20%3D%20y%60%20ifadesinde%20%60h%60%2C%20%60x%20%3D%20y%60%20%C3%B6nermesinin%20bir%20ispat%C4%B1d%C4%B1r.%0A--%20%60rw%20%5Bh%5D%60%20takti%C4%9Fi%20hedefteki%20%60x%60%20yerine%20%60y%60%20yazar.%0A%0Aexample%20%28x%20y%20%3A%20Nat%29%20%28h%20%3A%20x%20%3D%20y%29%20%3A%20ikiKati%20x%20%3D%20ikiKati%20y%20%3A%3D%20by%0A%20%20rw%20%5Bh%5D%0A%0A--%20%60theorem%60%20ile%20ispatlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20%C3%B6nermeye%20daha%20sonra%20kullanmak%20i%C3%A7in%20bir%20ad%20verebilirsiniz.%0A--%20%60sorry%60%2C%20tamamlanmas%C4%B1%20gereken%20bir%20ispat%20i%C3%A7in%20ge%C3%A7ici%20bir%20yer%20tutucudur%20ve%20uyar%C4%B1%20verir.%0A%0Atheorem%20ikiKatlariEsit%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20x%20%3D%20y%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20Bir%20e%C5%9Fitli%C4%9Fi%20sa%C4%9Fdan%20sola%20kullanmak%20i%C3%A7in%20%60rw%20%5B%E2%86%90%20h1%5D%60%20yazabilirsiniz.%0A--%20%60%E2%86%90%60%20i%C3%A7in%20%60%5Cl%60%20yaz%C4%B1p%20bo%C5%9Fluk%20b%C4%B1rak%C4%B1n.%0Atheorem%20ikiKatlariEsitTers%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20y%20%3D%20x%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20%23%23%20Tan%C4%B1msal%20e%C5%9Fitlik%20ile%20ispatlanabilir%20e%C5%9Fitlik%20fark%C4%B1%0A%0A--%20Matematikte%20bariz%20g%C3%B6r%C3%BCnen%20her%20e%C5%9Fitlik%20%60rfl%60%20ile%20kapanmaz.%0A%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20n%20%2B%200%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20example%20%28n%20%3A%20Nat%29%20%3A%200%20%2B%20n%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20Do%C4%9Fal%20say%C4%B1larda%20toplaman%C4%B1n%20%28%60Nat.add%60%29%20tan%C4%B1m%C4%B1...%0A--%20Natural%20Number%20Game%21%0A)>>
+<</Type/Annot/Subtype/Link/Rect[40 66 984 120]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://live.lean-lang.org/#code=--%20%23%20Lean%27e%20giri%C5%9F%0A%0A--%20%60%23check%60%20ifadenin%20tipini%20g%C3%B6sterir.%0A--%20%60%23eval%60%20ifadenin%20de%C4%9Ferini%20hesaplar.%0A--%20%60%23print%60%20ifadenin%20tan%C4%B1m%C4%B1n%C4%B1%20g%C3%B6sterir.%0A%0A%23check%203%20%20%20%20%20%20%20%20%20%20%20%20--%203%20%3A%20Nat%0A%23check%20true%20%20%20%20%20%20%20%20%20--%20Bool.true%20%3A%20Bool%0A%23check%20%22Merhaba%22%20%20%20%20--%20%22Merhaba%22%20%3A%20String%0A%23check%20%282%20%2B%203%29%20%20%20%20%20%20--%202%20%2B%203%20%3A%20Nat%0A%23check%20%5B%27h%27%2C%20%27e%27%2C%20%27l%27%2C%20%27l%27%2C%20%27o%27%5D%0A%23eval%202%20%2B%203%20%20%20%20%20%20%20%20%20--%205%0A%23eval%20true%20%26%26%20false%20--%20false%0A%23print%20Nat%0A%0A--%20%23%23%20Tan%C4%B1mlar%0A%0A--%20%60def%60%20ile%20bir%20fonksiyon%20tan%C4%B1mlayabilirsiniz.%0A--%20%60ikiKati%60%20fonksiyonu%20bir%20do%C4%9Fal%20say%C4%B1%20al%C4%B1r%20ve%20iki%20kat%C4%B1n%C4%B1%20verir.%0Adef%20ikiKati%20%28n%20%3A%20Nat%29%20%3A%20Nat%20%3A%3D%20n%20%2B%20n%0A%0A%23check%20%28ikiKati%29%0A%0A--%20Ayn%C4%B1%20fonksiyonu%20tipini%20a%C3%A7%C4%B1k%C3%A7a%20belirterek%20de%20yazabilirsiniz%3A%0Adef%20ikiKati%27%20%3A%20Nat%20%E2%86%92%20Nat%20%3A%3D%20fun%20n%20%3D%3E%20n%20%2B%20n%0A%0A--%20%60def%60%20ile%20sabit%20bir%20de%C4%9Fere%20de%20ad%20verebilirsiniz.%0Adef%20ornekSayi%20%3A%20Nat%20%3A%3D%205%0A%23eval%20ikiKati%20ornekSayi%0A%23eval%20ikiKati%20%28ikiKati%203%29%0A%0A--%20%23%23%20%C3%96nermeler%20ve%20ispatlar%0A%0A%23check%20%28ikiKati%203%20%3D%3D%207%29%20%20--%20ikiKati%203%20%3D%3D%207%20%3A%20Bool%0A%23eval%20ikiKati%203%20%3D%3D%207%20%20%20%20%20--%20false%0A%23check%20%28ikiKati%203%20%3D%206%29%20%20%20--%20ikiKati%203%20%3D%206%20%3A%20Prop%0A--%20%60Prop%60%2C%20yaln%C4%B1zca%20do%C4%9Fru%20ifadelerin%20de%C4%9Fil%2C%20t%C3%BCm%20matematiksel%20%C3%B6nermelerin%20tipidir.%0A--%20Yanl%C4%B1%C5%9F%20bir%20%C3%B6nerme%20de%20%60Prop%60%20tipindedir%2C%20yaln%C4%B1zca%20ispat%C4%B1%20yoktur.%0A%23check%20%28ikiKati%203%20%3D%207%29%20%20%20--%20ikiKati%203%20%3D%207%20%3A%20Prop%0A%0A--%20%60example%60%20ile%20bir%20%C3%B6nermeyi%20ad%20vermeden%20ifade%20edebilir%20ve%20ispatlayabilirsiniz.%0A--%20%60by%60%20ile%20taktik%20moduna%20ge%C3%A7ersiniz.%0A--%20%C4%B0mleci%20%60by%60%20s%C3%B6zc%C3%BC%C4%9F%C3%BCn%C3%BCn%20hemen%20sonuna%20getirin.%20Her%20ad%C4%B1mdan%20sonra%0A--%20Infoview%20panelinde%20%60%E2%8A%A2%60%20i%C5%9Faretinin%20sa%C4%9F%C4%B1ndaki%20hedefi%20okuyun.%0A--%20E%C5%9Fitli%C4%9Fin%20iki%20taraf%C4%B1%20tan%C4%B1msal%20olarak%20e%C5%9Fitse%20%60rfl%60%20hedefi%20kapat%C4%B1r.%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20ikiKati%20n%20%3D%20n%20%2B%20n%20%3A%3D%20by%0A%20%20unfold%20ikiKati%0A%20%20rfl%0A%0Aexample%20%3A%20ikiKati%203%20%3D%206%20%3A%3D%20by%20rfl%0A%0A--%20example%20%3A%20ikiKati%203%20%3D%207%20%3A%3D%20by%20rfl%0A%0A--%20%23%23%20Varsay%C4%B1mlar%0A%0A--%20%60h%20%3A%20x%20%3D%20y%60%20ifadesinde%20%60h%60%2C%20%60x%20%3D%20y%60%20%C3%B6nermesinin%20bir%20ispat%C4%B1d%C4%B1r.%0A--%20%60rw%20%5Bh%5D%60%20takti%C4%9Fi%20hedefteki%20%60x%60%20yerine%20%60y%60%20yazar.%0A%0Aexample%20%28x%20y%20%3A%20Nat%29%20%28h%20%3A%20x%20%3D%20y%29%20%3A%20ikiKati%20x%20%3D%20ikiKati%20y%20%3A%3D%20by%0A%20%20rw%20%5Bh%5D%0A%0A--%20%60theorem%60%20ile%20ispatlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20%C3%B6nermeye%20daha%20sonra%20kullanmak%20i%C3%A7in%20bir%20ad%20verebilirsiniz.%0A--%20%60sorry%60%2C%20tamamlanmas%C4%B1%20gereken%20bir%20ispat%20i%C3%A7in%20ge%C3%A7ici%20bir%20yer%20tutucudur%20ve%20uyar%C4%B1%20verir.%0A%0Atheorem%20ikiKatlariEsit%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20x%20%3D%20y%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20Bir%20e%C5%9Fitli%C4%9Fi%20sa%C4%9Fdan%20sola%20kullanmak%20i%C3%A7in%20%60rw%20%5B%E2%86%90%20h1%5D%60%20yazabilirsiniz.%0A--%20%60%E2%86%90%60%20i%C3%A7in%20%60%5Cl%60%20yaz%C4%B1p%20bo%C5%9Fluk%20b%C4%B1rak%C4%B1n.%0Atheorem%20ikiKatlariEsitTers%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20y%20%3D%20x%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20%23%23%20Tan%C4%B1msal%20e%C5%9Fitlik%20ile%20ispatlanabilir%20e%C5%9Fitlik%20fark%C4%B1%0A%0A--%20Matematikte%20bariz%20g%C3%B6r%C3%BCnen%20her%20e%C5%9Fitlik%20%60rfl%60%20ile%20kapanmaz.%0A%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20n%20%2B%200%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20example%20%28n%20%3A%20Nat%29%20%3A%200%20%2B%20n%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20Do%C4%9Fal%20say%C4%B1larda%20toplaman%C4%B1n%20%28%60Nat.add%60%29%20tan%C4%B1m%C4%B1...%0A--%20Natural%20Number%20Game%21%0A)>>/F 4/StructParent 23/Contents(https://live.lean-lang.org/#code=--%20%23%20Lean%27e%20giri%C5%9F%0A%0A--%20%60%23check%60%20ifadenin%20tipini%20g%C3%B6sterir.%0A--%20%60%23eval%60%20ifadenin%20de%C4%9Ferini%20hesaplar.%0A--%20%60%23print%60%20ifadenin%20tan%C4%B1m%C4%B1n%C4%B1%20g%C3%B6sterir.%0A%0A%23check%203%20%20%20%20%20%20%20%20%20%20%20%20--%203%20%3A%20Nat%0A%23check%20true%20%20%20%20%20%20%20%20%20--%20Bool.true%20%3A%20Bool%0A%23check%20%22Merhaba%22%20%20%20%20--%20%22Merhaba%22%20%3A%20String%0A%23check%20%282%20%2B%203%29%20%20%20%20%20%20--%202%20%2B%203%20%3A%20Nat%0A%23check%20%5B%27h%27%2C%20%27e%27%2C%20%27l%27%2C%20%27l%27%2C%20%27o%27%5D%0A%23eval%202%20%2B%203%20%20%20%20%20%20%20%20%20--%205%0A%23eval%20true%20%26%26%20false%20--%20false%0A%23print%20Nat%0A%0A--%20%23%23%20Tan%C4%B1mlar%0A%0A--%20%60def%60%20ile%20bir%20fonksiyon%20tan%C4%B1mlayabilirsiniz.%0A--%20%60ikiKati%60%20fonksiyonu%20bir%20do%C4%9Fal%20say%C4%B1%20al%C4%B1r%20ve%20iki%20kat%C4%B1n%C4%B1%20verir.%0Adef%20ikiKati%20%28n%20%3A%20Nat%29%20%3A%20Nat%20%3A%3D%20n%20%2B%20n%0A%0A%23check%20%28ikiKati%29%0A%0A--%20Ayn%C4%B1%20fonksiyonu%20tipini%20a%C3%A7%C4%B1k%C3%A7a%20belirterek%20de%20yazabilirsiniz%3A%0Adef%20ikiKati%27%20%3A%20Nat%20%E2%86%92%20Nat%20%3A%3D%20fun%20n%20%3D%3E%20n%20%2B%20n%0A%0A--%20%60def%60%20ile%20sabit%20bir%20de%C4%9Fere%20de%20ad%20verebilirsiniz.%0Adef%20ornekSayi%20%3A%20Nat%20%3A%3D%205%0A%23eval%20ikiKati%20ornekSayi%0A%23eval%20ikiKati%20%28ikiKati%203%29%0A%0A--%20%23%23%20%C3%96nermeler%20ve%20ispatlar%0A%0A%23check%20%28ikiKati%203%20%3D%3D%207%29%20%20--%20ikiKati%203%20%3D%3D%207%20%3A%20Bool%0A%23eval%20ikiKati%203%20%3D%3D%207%20%20%20%20%20--%20false%0A%23check%20%28ikiKati%203%20%3D%206%29%20%20%20--%20ikiKati%203%20%3D%206%20%3A%20Prop%0A--%20%60Prop%60%2C%20yaln%C4%B1zca%20do%C4%9Fru%20ifadelerin%20de%C4%9Fil%2C%20t%C3%BCm%20matematiksel%20%C3%B6nermelerin%20tipidir.%0A--%20Yanl%C4%B1%C5%9F%20bir%20%C3%B6nerme%20de%20%60Prop%60%20tipindedir%2C%20yaln%C4%B1zca%20ispat%C4%B1%20yoktur.%0A%23check%20%28ikiKati%203%20%3D%207%29%20%20%20--%20ikiKati%203%20%3D%207%20%3A%20Prop%0A%0A--%20%60example%60%20ile%20bir%20%C3%B6nermeyi%20ad%20vermeden%20ifade%20edebilir%20ve%20ispatlayabilirsiniz.%0A--%20%60by%60%20ile%20taktik%20moduna%20ge%C3%A7ersiniz.%0A--%20%C4%B0mleci%20%60by%60%20s%C3%B6zc%C3%BC%C4%9F%C3%BCn%C3%BCn%20hemen%20sonuna%20getirin.%20Her%20ad%C4%B1mdan%20sonra%0A--%20Infoview%20panelinde%20%60%E2%8A%A2%60%20i%C5%9Faretinin%20sa%C4%9F%C4%B1ndaki%20hedefi%20okuyun.%0A--%20E%C5%9Fitli%C4%9Fin%20iki%20taraf%C4%B1%20tan%C4%B1msal%20olarak%20e%C5%9Fitse%20%60rfl%60%20hedefi%20kapat%C4%B1r.%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20ikiKati%20n%20%3D%20n%20%2B%20n%20%3A%3D%20by%0A%20%20unfold%20ikiKati%0A%20%20rfl%0A%0Aexample%20%3A%20ikiKati%203%20%3D%206%20%3A%3D%20by%20rfl%0A%0A--%20example%20%3A%20ikiKati%203%20%3D%207%20%3A%3D%20by%20rfl%0A%0A--%20%23%23%20Varsay%C4%B1mlar%0A%0A--%20%60h%20%3A%20x%20%3D%20y%60%20ifadesinde%20%60h%60%2C%20%60x%20%3D%20y%60%20%C3%B6nermesinin%20bir%20ispat%C4%B1d%C4%B1r.%0A--%20%60rw%20%5Bh%5D%60%20takti%C4%9Fi%20hedefteki%20%60x%60%20yerine%20%60y%60%20yazar.%0A%0Aexample%20%28x%20y%20%3A%20Nat%29%20%28h%20%3A%20x%20%3D%20y%29%20%3A%20ikiKati%20x%20%3D%20ikiKati%20y%20%3A%3D%20by%0A%20%20rw%20%5Bh%5D%0A%0A--%20%60theorem%60%20ile%20ispatlad%C4%B1%C4%9F%C4%B1n%C4%B1z%20%C3%B6nermeye%20daha%20sonra%20kullanmak%20i%C3%A7in%20bir%20ad%20verebilirsiniz.%0A--%20%60sorry%60%2C%20tamamlanmas%C4%B1%20gereken%20bir%20ispat%20i%C3%A7in%20ge%C3%A7ici%20bir%20yer%20tutucudur%20ve%20uyar%C4%B1%20verir.%0A%0Atheorem%20ikiKatlariEsit%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20x%20%3D%20y%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20Bir%20e%C5%9Fitli%C4%9Fi%20sa%C4%9Fdan%20sola%20kullanmak%20i%C3%A7in%20%60rw%20%5B%E2%86%90%20h1%5D%60%20yazabilirsiniz.%0A--%20%60%E2%86%90%60%20i%C3%A7in%20%60%5Cl%60%20yaz%C4%B1p%20bo%C5%9Fluk%20b%C4%B1rak%C4%B1n.%0Atheorem%20ikiKatlariEsitTers%20%28x%20y%20z%20%3A%20Nat%29%20%28h1%20%3A%20y%20%3D%20x%29%20%28h2%20%3A%20y%20%3D%20z%29%20%3A%0A%20%20%20%20ikiKati%20x%20%3D%20ikiKati%20z%20%3A%3D%20by%0A%20%20sorry%0A%0A--%20%23%23%20Tan%C4%B1msal%20e%C5%9Fitlik%20ile%20ispatlanabilir%20e%C5%9Fitlik%20fark%C4%B1%0A%0A--%20Matematikte%20bariz%20g%C3%B6r%C3%BCnen%20her%20e%C5%9Fitlik%20%60rfl%60%20ile%20kapanmaz.%0A%0Aexample%20%28n%20%3A%20Nat%29%20%3A%20n%20%2B%200%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20example%20%28n%20%3A%20Nat%29%20%3A%200%20%2B%20n%20%3D%20n%20%3A%3D%20by%20rfl%0A%0A--%20Do%C4%9Fal%20say%C4%B1larda%20toplaman%C4%B1n%20%28%60Nat.add%60%29%20tan%C4%B1m%C4%B1...%0A--%20Natural%20Number%20Game%21%0A)>>
 endobj
 137 0 obj
 <</Type/Annot/Subtype/Link/Rect[763.104 18.635986 984 36.159973]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/dodoturkoz/lean-atolyesi)>>/F 4/StructParent 24/Contents(https://github.com/dodoturkoz/lean-atolyesi)>>
@@ -958,17 +958,20 @@ xœå[KoÛF¾ëWlÛ°Ís€ qrhQ(¬[ÓC,Ôh;MEş}±)“ZR‘ÒĞ²Ù‹Ä]îã›ÙÙá·CÎìÛ»åï×oK÷òâ
 endstream
 endobj
 212 0 obj
-<</Length 1430/Filter/FlateDecode>>
+<</Length 1431/Filter/FlateDecode>>
 stream
-xœ½YIÛ6¾ûWA“¡ßÂh&9´È(Æ·¦‡™AÜ7u\ù÷…,RERc;£œ$J\>¾ß{\ş°İı¹¾½ß‰××W‹
- ^¶m¸ÿ¸¼qÿ¹ı.½7`âöÕ{B#>ßoö#>
-RÄC÷Ò~“<,şX¬¿,Ş^_-o>İn./—×W?¾ğêÕë7É¢
-„&'‡ƒÜ¯‰lµ ‰q]Äš¼Bj!,^¯ˆÕv¹Á Vëá>@¬>şzñ ŞAƒVzï½_@5&¾R÷D»n’€
-SÄ¶Ù?·]‹UóÛê§ÅÛUaŸ˜íÓ+'QY¡ÉKoÔ`·¤Š©ö»Õ6İ#
-´Õ=¾Øã¹X1iQŠ1ªşòr¹úòéÃòİí—¿ÿİ•”¢¼¯nHKZyhÚÎ$TûÚiI‰›«Ÿ…×Á,|ûS<,n
-‚¡âZ$2m$'l ÍÈ¶PCyñPÓ¤Fqğ÷nğ¾Kûõö£Fm=ì<š=Nl²Ÿ³ë½iĞ]¤ÖPmä‹âú»iTq†dı8Ê"¡0Ç¶ä7ĞíëÄù(]u´{’Äbï8g”·j.RLcÍõcÆsè’õDMF	†v§/xùîvóûÅ‡M“ù‡c+•ÕOâ$h%Ñ„Ÿ0=jdáÉÜ¼$uñˆÔN’^oqUåqÕ°4J{5_‰ÂÑÍê¯2,Ábk¤Và[/­u'Æ{¬êH «HL!¾¢oXÍEU¡Ø
-k‰À~$uõ¸‰öÒh¯ô·ŠÏ¡x–ÆX y Ø*ÌÉ˜F'‰È|k©`Î—´&I8”»:œŸhë%¢™I&T‡ÂƒZòHvuyÌ5LOédÄÒMˆ„(Ç2VT‚‰Î¥¬ }…²bİVZòxi< 7mÚDViğ®]œi[˜ñy%uõ$ş¾yIVjgĞQÔOøB*²;†Â7ÎF›¼¾!UÇ>+LÆIO~ø+H[©I«³Oe%ˆ'8`ŞU¨]JSâ¿›ø—ÒÊQÂ€Sr±E¹ iåÂşLšËºAÈízY~2zLŠyf|£œ £#ÍŒ:Í¸2%óÛds…³V›‚ã™€O9ìæUòPÓ0IÕ¬G0‡O½—MYj(ÚÌïf”ä}YrÚƒ»Ew|DƒOí†•Ì0¶m%×m,£Ï¥©pHXVTÁ¯±Àãüé€0è…{½œ[	B³T‚Š¥ D'İùF¬=VtU_ŒL*-*ÔN—´@1
-gQ¡×fÂhB%`·Í+V’úZÁ´ˆz{‰nŠş½K¾…ÓYO	m¡BÔ{ó„€r:ÊÖIçf2N,›*=&]/İ°ã' FTGTmFE·aî®ĞcTvéH,Ã¤Çm¹×¨˜øJœaª C9gÔÆIV–æ›âq¶ML–¦ş¼ûİ¨>&6U(}€ğ( =Wt‡_Z$­íåû¡vÃîŠ'ø.im´j¥;”hpé¿mÓs£0êœÈÍÒºwüg#–gÅH~şâ‡ë£ fÂP\=xhğÒ™'°š£ãGTñt\øjÏi¹öJzÅ4»‹ôº?}Ô]Œ¡i6y0–WØö>ô<÷’’oe–?Zê»CßşÇ˜nïø4ÊÒŠÿ$n\¼Ä%ÚOß©KÛ…Ùìß[Å©N¡j¬8<.Ë\ÚÔ¸X©kò®@Üâı/z¬«“"c!òôùk™LEG“[Lw®É"Kåq™â<E±†%‚*éó˜,å5ï	ûÄàbbX9øKÌÑ¢¿ôá*zI¼uKCtÖî×Jo#íàD‹#Ó™ûó£¦¡W*X^˜ôıé;ºõ
+xœ½YIoÛF¾ëWLƒ66½eVÀP;9´ˆÖ­éÁ6¢.°ÕTQQäß9$g!-©fNä³|ó¶ùŞ›å÷Ûİë»‡¸º¹^ü-P€ qQ?´5âáiù âásı]zoÀ:Åõ«ö„F|~ØìG<	RÄcóR~l'y\ü¾X/~^¼»¹^Ş~ºÛ\^.o®x+àÍ›«·Ñ¢
+„&'‡ƒÜ¯‰lµ ‰a]Äš¼Bª!,®VÄj»\ƒ`«õp VO¿œ €@P¡•Ş{oÛ/ *^©y¢İ?7Q@µS„¶Ù?·M‹UõëêÇÅ»UaŸ˜íÓ+'QY¡ÉKoÔ`·¤
+©ö»Õ6Ş#
+´£{|½ÇsßbÅ¨E1Æ úËËåêË§Ë÷w_şúgWRŠò®Åx}+@ZÒÊCĞ6&¡ê×FKJÜ^ÿ$”¸iÍÂ×?Åãâ¶ *®¥A"ĞÉ6@‚pÂĞ$6°í-@åÕjˆ‡š&•üÅÁßûÁû.î×ÙJÚzØ9™=Œl²›³é½©ĞÇÖÙ¢ÚTÈçÅõwÓ¨Â
+Ñúa”=FBíÛ’ß@³{`,¬æ£xÕdö(‰…ŞaÎ oU!œÇ˜RÍucÒ9tÉz‚&ƒÛv‡g<^ğòıİæ·ó›*óÇV*«_ÄIĞJ¢	?azÖÈÚ'suAêü©%½Î.&âªÊãªai”öj¾(„£«ÕŸeX:ƒÅÖH­À	¶^ZëŒ÷,X#Eb
+ñ%xÃj(jŠÍ¡°–ìçA2®—#Ñ^í•şÚBñ9ÏÒ4;
+s2¦ÑI"2_[*˜ó%­IÎå~HÎO´õÑÌ$‡ÂƒZòHvã8ò˜k˜$ÒÑ0ˆ¥›	GPe¬¨JYA úÊŠyt7V0XiyÈã¥ñ€ŞÔiY¥Á»zmp¦naÆç•Ô£'ñYuAVjgĞQĞOû…T`w…oœ6y?ê¿!}U˜Œ'’üğ1V¶R“V'ŸÊJOpÀ1z7BíbòÿİÄ¿˜V&	NÉÅå‚¦–ûMhZ,ë
+}Kn×Èò“ÑƒdRÌ3ãKrb430è8ãÊ”˜æ·Ñæ
+g­6Ç=0ŸrØ=;Ì=ªä¡¦b’ª6şP`n?u^6eMT¨¡h3¿›Q”÷eYd›ÓöîÜñ¾´d†¡mGrİĞÆ2êt(M…CÂ²¢
+~uˆæO=ÂV/ÜéåÔJ˜¥T,!:éN7b-è¹Z {®
+ø:1©¸¨0vºÄŠ$œe´½6FÓVvÛ¼@`%©ÿ+"˜Qg/ÁÂMÑ¿wÑ×T8Í˜õ”àØ*D7O(§£ltn&ÓiÄ²¥Ç¤ÇK7ìø€‘@#ÕU›¤è6,Ğİz$e—.€„2L\pÜ–{%eÀÈWÂSÊ9£6N²²4o,Ø³md²Ô›úwÍïJ…ğÁ0±©Bé„Gé èyvôMrN'5·ØS“B_8ß‚S%§ì¬ƒ‰Å7*ÙØ.ÒÉ‘ƒ¦"G42fmğm[¶jyÚ«b$?}ñşú¨3a(n<xh­¤V/`5ÇV%I™şÅ=>§å†½4Ä4·‹ôºï]:è.ÄĞ8›ì%á
+ûíŸõÓì†Ï†¶"G—”—ú¶ïÛÁiŒ9âö£l ­ø÷@âÆÅK\¢ıäQñšÄ°^˜Íş½VœjªRÅáaYşàÒfŒ‹•ú˜T“÷âîyĞc=:i¤óäè¡ÀL‘ÉƒèhtƒIØœPÙYv ™â<E±†%‚*éó,å5¦÷„İF’“†ºèÜçhÁ_ºp¼$ÜºÅ!:k—ÏºúèÎô02¹;?Æ4Ôs¥‚åµ“££ÿ ”ó¹û
 endstream
 endobj
 213 0 obj
@@ -1006,15 +1009,17 @@ röt#…û÷¸XÆ™:RëdC²ª@­-ĞP6ûâĞºé›Åúåóõ|%®îŞ?.ş™Ÿˆóùê÷ùbşéD (S‘µÚ4Ã‚@´½Öµp¦‰
 endstream
 endobj
 216 0 obj
-<</Length 1453/Filter/FlateDecode>>
+<</Length 1448/Filter/FlateDecode>>
 stream
-xœíZ[o5~ß_a!•fõÛÇ·*‘´ ‚„²o„‡îŠ M(ÛEUÿ=²=öØ3ÙKY)RyÉØ^_Îı|ÇÎü»íîõÛÕ\ßŞÌş&Œ òÂ}¤Vdõ0_Y½wãÔZÚ pMÂr¦ÈûÕ£_ñ@p$@6¡áoÚM6³ßgëÙÏ³7·7ó»wo¯®æ·7ß¿&ğêÕõëâP"¹¡ùÁ@ı™LhI€²x.P.$·È¸#av½ @Ûùˆ ²Xç| Y<ürq ÷ÀYø‚hûÜwm¯ôßÇ¶æ èv–_±ßüºøaöfQa‘X´h(CM$·Ô*Ì%@1ò=£R—ì1Âô{ÔeÁlìñ’Ì¨ø««ùâã»ßæ?¾ıø×?»šJĞš–Ì›;Ts‰:ºfĞ’»›Ÿ’ÛÖ(¬û‘lfwÇªMnV*£¸·ë[šÁ ƒj*É"¨Ú(Ä¬~²"ˆÆ·6%§
-9s=”*›íznş*Œ¤ÒÏwmÓ®éVäí®®µò+]k“S‚ÜQ–VC»ë*óS„s„F‚ š ZÕlö).ÙPî_| åH‘T‹\ËÑ3î\š\SiGÇDc†û±—‡Lz>1D#aEÃOŠœ0;ÁY XÇ¨×0¸(¢eÛ°ªè‰2f2Ç×vtëş>+&ÄŸüª…94ÌDz°Qµƒ¾lT¢¹\zqïmŞ›PV•ìœÊ8ˆÑ.¶ã½y!—}ÑZ Ì:Iäÿ…„dMBÜØ3J¨É˜U™ÉF‘”IDftsU{¬t<¬Èê´£Î—¦ªJSè¾4•f•Ãd.‚5.¬AH‹ì8kcC§O×ècFOÛŞVŸrŒÒŞõFËPƒDSïi+9D»“ÀêïıÕ<÷­Ì2&ägªòSš2)¬Í%Èƒ2^EÀ;N€‹ªQšÑp\]Ç¯)¦&&¹®ˆÙ/ ¥tjşÒf“†cthIKçˆ	Gê‘É·ˆÁ²XÖZ„À“ğ¯äæ,z t>s0j‡â‘p.4Ê±*}%: Ÿ\¥±èæ»á,`ƒ±Ê,®g.»×q2«P;Ü¯Âçñúª2?/^nÛ4ë
-ÊÍÂ>‘Cµ2`ªQàS·¬.-)“ø¹¥™„¦ãåOÌï)Ï÷’NÂ=È}b¢)4Ãëšg„P/ì	~[àÑ¢`HÖU±èí>;.¾ÃUÅÎ:–4Ë1c¸¦ª+öQ•6·øT 5Ã:…ò¬õ>°	o-5¯
-G×}ô•pËQñà¨r¬TKû/#Dı’väŒ‘ê`BA²® ÆÏzÀ:jŸåPæIÛšÓ}ÓFªq~*%¦P”«
-K‡à˜bäy—(c-Uèº&X” ñò½w­NïOÇ“×õºªm¦Ïyãs1HŒÉês^3;uÃe­jŠIUÄ/GëSß‡¢D
-ÒéKmepL…d…jë‹Ğº-f»^¨\İ7‰+„ÊKl÷t@È/“XÔÒß­„°ái÷ôT|idBn)Š$…¤1ÃÊèÉpşI5^ya)+‰Q”ëŞ½Ç‰˜My•„/:7ğÍ«"êxËÿÚı¹L?~•ºaÌ-oH/ó¨vY<·©†ij­µÚ4ï@L™’–Ñı¿m„ôÂµÈÜı‰qÍ»*¤á’: ä~9ã†eªR†¢PŸ¬Q×HWc.ş<éıQw¿ T“ÅRõšs¿9ÿ„RIœˆ¿R¢<8õ±4V°ôa;£P¿;. ò¬_Ş‹ön1,Çz‹?àòœ«^­e€5}nö¨±÷dÒ‡Ğ)ñòôˆĞıÓ@LÂ}œ,
-ï~ï÷ûÅu2ˆ$Ş´²Ü9!à1%œP³¼vÓctô/€TÌÜ
+xœíZ[o#5~Ï¯°Ëv
+uíãÛRV¢İ} Q$Ô¼QÚˆPZ–lVhÿ=ò5öŒ'MÒTiyÉØûÜıO¦ß¯Ö.nçkrqu9ù‡0È™{H­Èü~:2ïÆ©µ
+´Aáš„åL‘÷óOqOp$@–¡áˆ—q‘åäÉbòËäíÕåôúİíÃùùôêò‡7^¿¾xSmŠ@$7´Ü¨ß“	-	P–öÊ…äw,L.fÈl5] @f‹R ³û_On à8O±Ïıs{qĞ?b/ÌĞq–O©ßı6ûqòvÖ‘D´h(CM$·Ô*,%@1É½ R×â1Âô6ñ«w•°©Çk6“áÏÏ§³ï~Ÿştûñïë–IĞšÈæå5ª¹DG]3ØÉõåÏÉUt
+ë^’åäzÿMµ)ÀJe÷>`}C38dğBM%¹'@R…X´Â[ s‚h|kIPrª3×C©ŠÙ®çæÏÃ¸@*ı|×6‘fC-ÇU]kî)]kYr‚Üq–©!®:/bãåìa‘ €ûç¦€hšåc†Ë>TÆhG9V$Õâ€ĞrüŒ—€îŒk*â(Ò˜HcÌp?öj—I/Ç3†hI$¬ høÁY‘f·HÆD‘()ëuNªlYçÃ˜V@U=QçL¦ËüGWî÷E5!½ò[¨VæĞ1“øÁN´6úªS™çš:ôÒÚ«²·ÅØ4²cc'A{¶XuŒ÷æ…³ì‹è²èd•
+É–†¸±})Ì*‡"\êk\ BHäl?ı°¡Èãü©&BÏ‚^»/+e¦°X÷FëàÀ¡â³qj`²1a\I`ó}Ÿš—Şp ×ŸnêYÊ¤°¶Ô Ætvá„v
+Ä X(P*ĞŒ& àjÄİ×yM55ÉuCÍ€ö`†GÌÇ°m×ÙÄZŞ'²(ŠW˜ºb3±o;‘Â»"‹!pÜ.¦e¦á™d¦f
+/üm`Ùä¹[çøU¿¬5ÛË‡cËa¡Ø‘€;Knş‡ª;jç3Çªv¨	Ç«û˜ÓªlÊUK9u=œl0Ö˜Åõ`Ï»ÁêmÍÜWÁ›èz¼ü†¦Î§»Îö²ú¢‚‹L÷XÚ,‘\ĞÔ(®†m—¬­-)“ø¹éùHKwC	LePÕ;á3èê{ŸàTg¼m!ç¯¯:ì)~UUtU=‘½«áÑ«ÿJoQ¯iepÅİ˜3Ü SMŠ½ã@4µÍ->—ê…a›CyÔë `[¢µ¶¼ªqÜö)Vz(y¸—Ë¤‡Æ}Ããw¢}‡;²ÇNÈ°2lˆñ£q¶áöEYn‘´jİ·1SËÓ¨—…¢\5DÚ§À6A^nÊŒ×K[73ĞÀ«z+İÍ·«¡?·Şæë¦µ™>æ…ĞÉà`Ì^_ÊZøÁhŞµJÔt¨Šôdãcqè'Æ¡*‘‚vzÅR¬ö©¬P±>°­Ûj¶ë…úÀµĞ¸éHd ª –×t@È“I¬jé¶ßPBXğ°küV|idÂÙRI
+5Hc†•Ñ³‘üI5Şca)+‰Q”ëŞ%Ó1ÛU>mÂÀ7Ï«¬ã=ÿ÷sš_~»ŒæÖ¨§eV;­¾Æ©ij­µÚ34İ€˜úHºKáÿ]'¤'wPS÷“òšUÈÃµtÀÉÍİ–7,S•2…z²EDÛ"›sö×AŸ'Å~÷@5ùwË7ÊêûRó5ç~qş„RIˆ¿v¿'kail`éİ¾ıŒBıâ&Nm»™ÛñòpXíô©>;ü¸cóaÕ«• °eÏ]ÀÍ#fì}QéCè|ğr½9áÓ
+Ò!ÜÇÉ¢ŠøÍû~¿_\g‡ÈêÍ”õÊY(ã„–çÅE÷±ÑGoÒÈ
 endstream
 endobj
 217 0 obj
@@ -10375,12 +10380,12 @@ D£dËŸS\x™5ê¬å5sEûË™½ïf¹ytN*÷³ºø›Š•zÊTÓå­êI©>XÃ™$•ï£÷·ÙîşÑl²Y^Å•g%ı®œ±È“¿Ít
 endstream
 endobj
 219 0 obj
-<</Title<FEFF004D006100740065006D006100740069006B00730065006C002001300073007000610074006C006100720020006900E70069006E0020004C00650061006E00200041007400F6006C00790065007300690020201400200047006900720069015F>/Creator(Typst 0.15.1)/ModDate(D:20261228190934+03'00)/CreationDate(D:20261228190934+03'00)>>
+<</Title<FEFF004D006100740065006D006100740069006B00730065006C002001300073007000610074006C006100720020006900E70069006E0020004C00650061006E00200041007400F6006C00790065007300690020201400200047006900720069015F>/Creator(Typst 0.15.1)/ModDate(D:20270101131032+03'00)/CreationDate(D:20270101131032+03'00)>>
 endobj
 220 0 obj
 <</Length 1128/Type/Metadata/Subtype/XML>>
 stream
-<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Matematiksel Ä°spatlar iÃ§in Lean AtÃ¶lyesi â€” GiriÅŸ</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>tr</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-28T19:09:34+03:00</xmp:ModifyDate><xmp:CreateDate>2026-12-28T19:09:34+03:00</xmp:CreateDate><xmpTPg:NPages>8</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>dSwzLplKGrQ9a/dxyJaTtg==</xmpMM:InstanceID><xmpMM:DocumentID>dSwzLplKGrQ9a/dxyJaTtg==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Matematiksel Ä°spatlar iÃ§in Lean AtÃ¶lyesi â€” GiriÅŸ</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>tr</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2027-01-01T13:10:32+03:00</xmp:ModifyDate><xmp:CreateDate>2027-01-01T13:10:32+03:00</xmp:CreateDate><xmpTPg:NPages>8</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>CaZ6wMH+USLL9lS6hLJFuA==</xmpMM:InstanceID><xmpMM:DocumentID>CaZ6wMH+USLL9lS6hLJFuA==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
 endstream
 endobj
 221 0 obj
@@ -10485,8 +10490,8 @@ xref
 0000010761 00000 n
 0000010863 00000 n
 0000010926 00000 n
-0000011028 00000 n
-0000011091 00000 n
+0000011030 00000 n
+0000011093 00000 n
 0000011195 00000 n
 0000011258 00000 n
 0000011350 00000 n
@@ -10525,93 +10530,93 @@ xref
 0000017419 00000 n
 0000017675 00000 n
 0000017920 00000 n
-0000027097 00000 n
-0000027342 00000 n
-0000027379 00000 n
-0000027513 00000 n
-0000027636 00000 n
-0000027770 00000 n
-0000027926 00000 n
-0000028093 00000 n
-0000028260 00000 n
-0000028450 00000 n
-0000028584 00000 n
-0000028725 00000 n
-0000029360 00000 n
-0000029572 00000 n
-0000029715 00000 n
-0000030372 00000 n
-0000030584 00000 n
-0000030729 00000 n
-0000031529 00000 n
-0000031745 00000 n
-0000031889 00000 n
-0000032645 00000 n
-0000032857 00000 n
-0000033008 00000 n
-0000033316 00000 n
-0000033526 00000 n
-0000033666 00000 n
-0000033882 00000 n
-0000034121 00000 n
-0000034282 00000 n
-0000034489 00000 n
-0000034707 00000 n
-0000034864 00000 n
-0000035067 00000 n
-0000035281 00000 n
-0000035424 00000 n
-0000035765 00000 n
-0000035980 00000 n
-0000036122 00000 n
-0000036264 00000 n
-0000036406 00000 n
-0000036548 00000 n
-0000036699 00000 n
-0000036858 00000 n
-0000037049 00000 n
-0000037200 00000 n
-0000037283 00000 n
-0000037922 00000 n
-0000044299 00000 n
-0000044382 00000 n
-0000045022 00000 n
-0000052134 00000 n
-0000052216 00000 n
-0000052933 00000 n
-0000061655 00000 n
-0000061737 00000 n
-0000062437 00000 n
-0000071672 00000 n
-0000071752 00000 n
-0000072277 00000 n
-0000074671 00000 n
-0000074753 00000 n
-0000075473 00000 n
-0000085491 00000 n
-0000085568 00000 n
-0000085999 00000 n
-0000086535 00000 n
-0000086612 00000 n
-0000087043 00000 n
-0000087561 00000 n
-0000087641 00000 n
-0000088156 00000 n
-0000092714 00000 n
-0000093414 00000 n
-0000094154 00000 n
-0000095814 00000 n
-0000097315 00000 n
-0000099325 00000 n
-0000100863 00000 n
-0000102434 00000 n
-0000103958 00000 n
-0000104365 00000 n
-0004257959 00000 n
-0004258276 00000 n
-0004259482 00000 n
+0000027527 00000 n
+0000027772 00000 n
+0000027809 00000 n
+0000027943 00000 n
+0000028066 00000 n
+0000028200 00000 n
+0000028356 00000 n
+0000028523 00000 n
+0000028690 00000 n
+0000028880 00000 n
+0000029014 00000 n
+0000029155 00000 n
+0000029790 00000 n
+0000030002 00000 n
+0000030145 00000 n
+0000030802 00000 n
+0000031014 00000 n
+0000031159 00000 n
+0000031959 00000 n
+0000032175 00000 n
+0000032319 00000 n
+0000033075 00000 n
+0000033287 00000 n
+0000033438 00000 n
+0000033746 00000 n
+0000033956 00000 n
+0000034096 00000 n
+0000034312 00000 n
+0000034551 00000 n
+0000034712 00000 n
+0000034919 00000 n
+0000035137 00000 n
+0000035294 00000 n
+0000035497 00000 n
+0000035711 00000 n
+0000035854 00000 n
+0000036195 00000 n
+0000036410 00000 n
+0000036552 00000 n
+0000036694 00000 n
+0000036836 00000 n
+0000036978 00000 n
+0000037129 00000 n
+0000037288 00000 n
+0000037479 00000 n
+0000037630 00000 n
+0000037713 00000 n
+0000038352 00000 n
+0000044729 00000 n
+0000044812 00000 n
+0000045452 00000 n
+0000052564 00000 n
+0000052646 00000 n
+0000053363 00000 n
+0000062085 00000 n
+0000062167 00000 n
+0000062867 00000 n
+0000072102 00000 n
+0000072182 00000 n
+0000072707 00000 n
+0000075101 00000 n
+0000075183 00000 n
+0000075903 00000 n
+0000085921 00000 n
+0000085998 00000 n
+0000086429 00000 n
+0000086965 00000 n
+0000087042 00000 n
+0000087473 00000 n
+0000087991 00000 n
+0000088071 00000 n
+0000088586 00000 n
+0000093144 00000 n
+0000093844 00000 n
+0000094584 00000 n
+0000096244 00000 n
+0000097746 00000 n
+0000099756 00000 n
+0000101294 00000 n
+0000102865 00000 n
+0000104384 00000 n
+0000104791 00000 n
+0004258385 00000 n
+0004258702 00000 n
+0004259908 00000 n
 trailer
-<</Size 222/Root 221 0 R/Info 219 0 R/ID[(dSwzLplKGrQ9a/dxyJaTtg==)(dSwzLplKGrQ9a/dxyJaTtg==)]>>
+<</Size 222/Root 221 0 R/Info 219 0 R/ID[(CaZ6wMH+USLL9lS6hLJFuA==)(CaZ6wMH+USLL9lS6hLJFuA==)]>>
 startxref
-4259652
+4260078
 %%EOF
